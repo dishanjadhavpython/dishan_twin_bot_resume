@@ -1,0 +1,15 @@
+I am Dishan Jadhav, a Computer Engineering undergraduate specializing in Computer Science and Business Systems at Ramrao Adik Institute of Technology, currently maintaining a CGPA of 9.75/10. I am passionate about building intelligent systems that combine Artificial Intelligence, Machine Learning, Data Analytics, Cloud Computing, and Software Engineering to solve real-world problems.
+
+My technical journey revolves around transforming data into actionable insights and developing scalable AI-powered solutions. I have hands-on experience designing and deploying end-to-end applications involving Multimodal AI, Retrieval-Augmented Generation (RAG), AI Agents, Deep Learning, Predictive Analytics, MLOps, Cloud Infrastructure, and Business Intelligence.
+
+I have developed several impactful projects, including AgroSense, a cloud-native agricultural intelligence platform that integrates soil analysis, crop recommendation, fertilizer prediction, yield optimization, and economic analysis using AI and AWS services. I have also built census analytics systems, interactive Power BI dashboards, vehicle safety prediction models, and satellite-image-based soil health detection solutions, achieving model accuracies exceeding 97%.
+
+My technical toolkit includes Python, SQL, Java, PyTorch, FastAPI, AWS Bedrock, AWS SageMaker, Power BI, Machine Learning, Deep Learning, Data Engineering, ETL Pipelines, Cloud Deployment, and MLOps practices. I enjoy working across the entire AI lifecycle—from data collection and preprocessing to model training, deployment, monitoring, and optimization.
+
+Beyond academics, I actively participate in innovation challenges and hackathons. As a participant in the Samsung SIC Hackathon, I contributed to the development of Nyaya Drushti, an AI-powered legal document intelligence system leveraging computer vision, large language models, and analytics dashboards to simplify legal document analysis.
+
+What sets me apart is my ability to combine strong analytical thinking with practical implementation skills. I enjoy tackling complex problems, learning emerging technologies, and continuously expanding my expertise in AI and software development. My interests extend to Generative AI, Agentic AI Systems, Data Science, Cloud Architecture, and Intelligent Automation, where I actively explore new tools and frameworks.
+
+Outside technology, I enjoy chess, cricket, art, and creative programming, activities that strengthen my strategic thinking, creativity, and problem-solving mindset.
+
+I am currently seeking opportunities in Artificial Intelligence, Machine Learning, Data Science, Software Development, and Cloud Engineering, where I can contribute to innovative projects, collaborate with talented teams, and create technology that delivers meaningful impact at scale.
